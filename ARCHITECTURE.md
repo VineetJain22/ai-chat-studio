@@ -49,7 +49,7 @@ To make that bet survivable:
 
 Spend is estimated from character count (≈4 chars/token), priced per model, accumulated in `localStorage`, and reset on the 1st of the month ([`src/lib/quota.ts`](src/lib/quota.ts)). Zero backend state — the UI (`QuotaIndicator`) is a thin display on top of it, nothing more.
 
-This is an honest trade-off, not an oversight: it's trivially resettable by clearing browser storage and isn't a real spend cap — it's a *usage nudge* for trusted users on a shared budget, not a billing system. A real ceiling has to live server-side (rate limiting, a provider-level spend cap, or a database-backed counter) the moment this needs to hold against someone trying to get around it. For an internal tool with a handful of known users, the simpler thing was the right call; it would not be for a public-facing product.
+This is an honest trade-off, not an oversight: it's trivially resettable by clearing browser storage and isn't a real spend cap — it's a *usage nudge* for trusted users on a shared budget, not a billing system. A real ceiling has to live server-side (rate limiting, a provider-level spend cap, or a database-backed counter) the moment this needs to hold against someone trying to get around it. For an internal tool for MVP, the simpler thing was the right call; it would not be for a public-facing product.
 
 ## Auth — Easy Auth pattern, runnable without Azure
 
