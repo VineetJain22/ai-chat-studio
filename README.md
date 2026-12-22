@@ -4,6 +4,8 @@ A multi-LLM chat app: GPT, Claude, and DeepSeek side by side behind one UI, one 
 
 **Stack:** Next.js 15 (App Router) · TypeScript · Tailwind CSS · OpenAI SDK · Anthropic SDK · models served via Azure AI Foundry
 
+> **Part 1 of 3.** This is the base chat app — no internal data, one provider abstraction. Part 2 adds retrieval over a document corpus: [rag-document-search](https://github.com/VineetJain22/rag-document-search) (contextual chunking, query rewriting, hybrid search, reranking, cited generation). Part 3 — a multi-step LLM workflow stitched together — is planned next. Each step takes on complexity a real problem actually needs, rather than front-loading it.
+
 ---
 
 ## What it does
@@ -80,4 +82,4 @@ This was still built from scratch, deliberately: the actual goal was narrower �
 
 ---
 
-*This repo is an anonymized extract of an internal tool, rebuilt from scratch for a focused single-purpose chat UI (the original also includes a RAG knowledge-search pipeline and a multi-step proposal-document generator — the former is a separate portfolio project in progress). All organization-specific references, credentials, and branding have been removed or genericized.*
+*This repo is an anonymized extract of an internal tool, rebuilt from scratch for a focused single-purpose chat UI (the original also includes a RAG knowledge-search pipeline and a multi-step proposal-document generator — the former is now published as [rag-document-search](https://github.com/VineetJain22/rag-document-search), Part 2 of this series; the latter is planned as Part 3). All organization-specific references, credentials, and branding have been removed or genericized.*
